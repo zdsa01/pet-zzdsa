@@ -505,6 +505,15 @@
 
   .cert-title{font-family:var(--serif,inherit);font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.2;color:#123f36;letter-spacing:.02em;margin:0 auto 18px;max-width:22ch}
   .cert-banner .cert-stage-img{margin-top:0}
+  @media (min-width:1100px){
+    .storenav .wrap{flex-wrap:nowrap;align-items:center;gap:14px}
+    .storenav nav{flex:0 1 auto;min-width:0;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+    .storenav nav::-webkit-scrollbar{display:none}
+    .storenav nav a{padding:13px 10px;white-space:nowrap;font-size:.88rem}
+    .store-search{flex:0 0 auto;margin-left:auto;padding:0}
+    .store-search input{width:180px}
+    .store-search button{padding:8px 14px}
+  }
   @media (max-width:820px){
     .storenav .wrap{flex-wrap:wrap;align-items:center;padding-left:16px;padding-right:16px}
     .storenav nav{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:0;min-width:0;flex:1 1 100%;order:1;scrollbar-width:none;-webkit-overflow-scrolling:touch}
