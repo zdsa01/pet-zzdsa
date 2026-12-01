@@ -502,6 +502,28 @@
   @media (prefers-reduced-motion: reduce){
     *{transition:none !important;scroll-behavior:auto !important}
   }
+
+  .cert-title{font-family:var(--serif,inherit);font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.2;color:#123f36;letter-spacing:.02em;margin:0 auto 18px;max-width:22ch}
+  .cert-banner .cert-stage-img{margin-top:0}
+  @media (max-width:820px){
+    .storenav .wrap{flex-wrap:wrap;align-items:center;padding-left:16px;padding-right:16px}
+    .storenav nav{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:0;min-width:0;flex:1 1 100%;order:1;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+    .storenav nav::-webkit-scrollbar{display:none}
+    .storenav nav a{padding:12px 10px;white-space:nowrap;font-size:.9rem}
+    .store-search{flex:1 1 100%;order:2;margin:0 0 10px;min-width:0;width:100%}
+    .store-search input{flex:1 1 auto;min-width:0;width:auto;max-width:none}
+    .store-search button{flex:none}
+    .co-in{padding:14px 16px;align-items:flex-start;gap:12px}
+    .co-logo{width:52px;height:52px;flex:none}
+    .co-name{font-size:1.22rem;gap:8px;line-height:1.25}
+    .co-name .cn{font-size:1rem}
+    .verified{font-size:.7rem;padding:3px 10px}
+    .co-meta{font-size:.84rem;gap:6px;overflow-wrap:anywhere}
+    .co-actions{width:100%;gap:8px}
+    .co-actions .btn{flex:1 1 auto;text-align:center;padding:10px 14px}
+    .float-contact{display:flex;flex-direction:row;width:auto;height:auto;right:10px;bottom:10px;gap:8px;opacity:.95}
+    .float-contact a,.float-contact div{width:42px;height:42px}
+  }
 </style>
 </head>
 <body>
@@ -628,7 +650,7 @@
   <!-- CERTIFICATES BANNER -->
   <section class="cert-banner" id="certs">
     <div class="wrap">
-      <h2 class="visually-hidden">COMPLETE QUALIFICATIONS AND CERTIFICATIONS</h2>
+      <h2 class="cert-title">完整资质与认证</h2>
       <img class="cert-stage-img" src="assets/img-21.jpeg" width="1920" height="649" alt="泽达宠物证书展示横幅（米白金色舞台）：COMPLETE QUALIFICATIONS AND CERTIFICATIONS 标题下，营业执照、HACCP、AAA 诚信经营、饲料生产许可证、美国 FDA 注册、AAA 质量服务与 AAA 企业信用 7 张证书装金框并排展示，中央金色奖杯（展示图）" loading="lazy" decoding="async" />
       <div class="cert-names">
         <span>营业执照</span><span>饲料生产许可证</span><span>美国 FDA 注册</span><span>HACCP 体系认证</span><span>AAA 信用评级</span>
@@ -703,26 +725,25 @@
         <img class="fade2" src="assets/img-06.jpeg" alt="" loading="lazy" decoding="async" aria-hidden="true" />
         <img class="fade2 d2" src="assets/img-05.jpeg" alt="" loading="lazy" decoding="async" aria-hidden="true" />
         <div class="slot-in">
-          <span class="slot-tag">公司视频位 · 约 2 分钟</span>
-          <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-          <b>公司视频位</b>
-          <span>正式公司视频由工厂提供后替换到这里；现在先用车间、实验室图片轮播展示，不使用任何外部工厂视频。</span>
+          <span class="slot-tag">车间实拍</span>
+                    <b>灌装 · 旋盖 · 贴标一条线</b>
+          <span>灌装、旋盖、贴标在同一车间完成，每瓶喷码批次号，可追溯到原料批次与生产日期。</span>
         </div>
       </div>
       <div class="slot">
         <img class="bg" src="assets/img-11.webp" alt="关节养护软咀嚼产品动图位" loading="lazy" decoding="async" />
         <img class="fade2 d2" src="assets/img-12.webp" alt="" loading="lazy" decoding="async" aria-hidden="true" />
         <div class="slot-in">
-          <span class="slot-tag">动图位</span>
-          <b>产品动图位</b>
-          <span>等用户提供产品动图后替换，现为产品图片自动轮播。</span>
+          <span class="slot-tag">剂型矩阵</span>
+          <b>六大剂型同厂生产</b>
+          <span>粉剂、软咀嚼、胶囊、滴剂、膏剂与营养凝胶，同一工厂多条产线，样品 7 天寄出。</span>
         </div>
       </div>
     </div>
     <div class="tour" id="factoryTour">
       <div style="padding:16px 18px 0">
         <h3 style="font-size:1.12rem">虚拟工厂导览</h3>
-        <p style="margin:4px 0 0;font-size:.88rem;color:var(--ink-soft)">切换标签在线看车间、实验室与办公区，点右上角可全屏查看。照片为工厂场景图，正式导览素材更新后同步替换。</p>
+        <p style="margin:4px 0 0;font-size:.88rem;color:var(--ink-soft)">切换标签查看车间、实验室与办公区，点右上角可全屏放大。所有画面均来自本厂产线。</p>
       </div>
       <div class="tour-tabs" role="tablist" aria-label="虚拟工厂导览区域">
         <button type="button" role="tab" aria-selected="true" data-tour="workshop">生产车间</button>
@@ -931,7 +952,7 @@
     <div class="sec-head">
       <p class="kicker">线下见面 · 2027 展会计划</p>
       <h2>展会与全球足迹</h2>
-      <p>2027 年我们计划参加四场宠物行业展会，每场都带全套样品与 COA 文件现场洽谈。展位号拿到官方确认后第一时间在本页更新，现在显示“待公布”的就是还没公布。</p>
+      <p>2027 年计划参加四场宠物行业展会，现场带全套样品与 COA 文件洽谈；展位号经官方确认后在下方更新。</p>
     </div>
     <div class="shows-wrap">
       <div class="shows-track" id="showsTrack">
@@ -1049,7 +1070,7 @@
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <img class="foot-logo" src="assets/img-07.png" alt="pet-zzdsa 品牌标志" width="230" height="151" loading="lazy" />
+        <img class="foot-logo" src="assets/img-07.webp" alt="pet-zzdsa 品牌标志" width="230" height="151" loading="lazy" />
         <h4>pet-zzdsa · 泽达宠物</h4>
         <p style="margin:0;font-size:.9rem;max-width:22rem">宠物保健品 OEM/ODM 制造商：Live-Flora™ 活菌技术，HACCP 体系认证、美国 FDA 注册，为 30+ 国家的品牌商、经销商与零售商提供贴牌与定制服务。</p>
       </div>
@@ -1723,7 +1744,7 @@ var LEAF = {
 /* shows & footprint */
 "线下见面 · 2027 展会计划":{en:"Meet us in person · 2027 trade shows",es:"Encuéntranos en persona · Ferias 2027",de:"Persönlich treffen · Messen 2027",ja:"対面で会う · 2027年展示会予定",pt:"Encontre-nos pessoalmente · Feiras 2027"},
 "展会与全球足迹":{en:"Trade Shows & Global Footprint",es:"Ferias y presencia global",de:"Messen & globale Präsenz",ja:"展示会とグローバル展開",pt:"Feiras e presença global"},
-"2027 年我们计划参加四场宠物行业展会，每场都带全套样品与 COA 文件现场洽谈。展位号拿到官方确认后第一时间在本页更新，现在显示“待公布”的就是还没公布。":{en:"In 2027 we plan to attend four pet-industry shows, bringing full sample sets and COA files for on-site meetings at each one. Booth numbers will be updated here as soon as the organisers confirm them — “to be announced” simply means not yet released.",es:"En 2027 planeamos asistir a cuatro ferias del sector, llevando juegos completos de muestras y archivos COA para reuniones en sitio. Los números de stand se actualizarán aquí en cuanto los organizadores los confirmen: «por anunciar» significa que aún no se han publicado.",de:"2027 planen wir vier Heimtiermessen, jeweils mit kompletten Mustersätzen und COA-Unterlagen für Gespräche vor Ort. Standnummern werden hier aktualisiert, sobald die Veranstalter sie bestätigen — „wird bekannt gegeben“ heißt einfach: noch nicht veröffentlicht.",ja:"2027年はペット業界の展示会4件への参加を予定し、各会場に全サンプルセットとCOAファイルを持参して商談します。ブース番号は主催者の確定後すぐにこのページで更新します。「発表待ち」はまだ公開されていないという意味です。",pt:"Em 2027 planejamos participar de quatro feiras do setor, levando conjuntos completos de amostras e arquivos COA para reuniões no local. Os números dos estandes serão atualizados aqui assim que os organizadores confirmarem — “a anunciar” significa apenas que ainda não foram divulgados."},
+"2027 年计划参加四场宠物行业展会，现场带全套样品与 COA 文件洽谈；展位号经官方确认后在下方更新。":{en:"In 2027 we plan to attend four pet-industry shows, bringing full sample sets and COA files for on-site meetings at each one. Booth numbers will be updated here as soon as the organisers confirm them — “to be announced” simply means not yet released.",es:"En 2027 planeamos asistir a cuatro ferias del sector, llevando juegos completos de muestras y archivos COA para reuniones en sitio. Los números de stand se actualizarán aquí en cuanto los organizadores los confirmen: «por anunciar» significa que aún no se han publicado.",de:"2027 planen wir vier Heimtiermessen, jeweils mit kompletten Mustersätzen und COA-Unterlagen für Gespräche vor Ort. Standnummern werden hier aktualisiert, sobald die Veranstalter sie bestätigen — „wird bekannt gegeben“ heißt einfach: noch nicht veröffentlicht.",ja:"2027年はペット業界の展示会4件への参加を予定し、各会場に全サンプルセットとCOAファイルを持参して商談します。ブース番号は主催者の確定後すぐにこのページで更新します。「発表待ち」はまだ公開されていないという意味です。",pt:"Em 2027 planejamos participar de quatro feiras do setor, levando conjuntos completos de amostras e arquivos COA para reuniões no local. Os números dos estandes serão atualizados aqui assim que os organizadores confirmarem — “a anunciar” significa apenas que ainda não foram divulgados."},
 "展位号待公布":{en:"Booth No.: to be announced",es:"Stand: por anunciar",de:"Standnr.: wird bekannt gegeben",ja:"ブース番号：発表待ち",pt:"Estande: a anunciar"},
 "北美买家集中到场的一站：带 COA 的样品包现场谈贴牌与定制。":{en:"Where North American buyers gather: talk private label and custom formulas over sample kits with COAs, right at the booth.",es:"Donde se reúnen los compradores norteamericanos: habla de marca propia y fórmulas a medida con kits de muestras con COA, en el propio stand.",de:"Wo sich nordamerikanische Käufer treffen: Eigenmarken und Maßformeln direkt am Stand besprechen — mit Muster-Kits inklusive COA.",ja:"北米バイヤーが集まる会場：ブースでCOA付きサンプルキットを見ながらプライベートラベルとカスタム処方を商談できます。",pt:"Onde os compradores norte-americanos se reúnem: converse sobre marca própria e fórmulas sob medida com kits de amostras com COA, no próprio estande."},
 "欧洲品牌商的主场：现场对接 EU 市场的标签与合规要求。":{en:"The home show for European brands: work through EU labelling and compliance requirements face to face.",es:"La feria local de las marcas europeas: revisa cara a cara los requisitos de etiquetado y cumplimiento de la UE.",de:"Die Hausmesse europäischer Marken: EU-Kennzeichnungs- und Compliance-Anforderungen persönlich durchsprechen.",ja:"欧州ブランドのホーム展示会：EUのラベルとコンプライアンス要件を対面で確認できます。",pt:"A feira local das marcas europeias: revise pessoalmente os requisitos de rotulagem e conformidade da UE."},
@@ -1799,7 +1820,7 @@ var LEAF = {
 "等用户提供工厂视频后替换为真实视频，现为车间图片占位。":{en:"This slot will be replaced with real factory footage once supplied — currently a workshop photo placeholder.",es:"Este espacio se sustituirá por imágenes reales de la fábrica cuando se suministren; ahora es una foto de taller.",de:"Dieser Slot wird durch echtes Werksmaterial ersetzt, sobald es vorliegt — aktuell ein Werkstattfoto als Platzhalter.",ja:"工場の実写動画が提供され次第差し替えます。現在は工場写真のプレースホルダーです。",pt:"Este espaço será substituído por imagens reais da fábrica quando fornecidas — agora é uma foto da oficina."},
 "动图位":{en:"Motion slot",es:"Espacio animado",de:"Animations-Slot",ja:"アニメーション枠",pt:"Espaço animado"},
 "产品动图位":{en:"Product motion slot",es:"Espacio animado de producto",de:"Slot für Produkt-Animation",ja:"製品アニメーション枠",pt:"Espaço animado de produto"},
-"等用户提供产品动图后替换，现为产品图片自动轮播。":{en:"To be replaced with supplied product motion graphics — currently an auto-rotating product slideshow.",es:"Se sustituirá por gráficos animados de producto suministrados; ahora es una rotación automática de fotos.",de:"Wird durch gelieferte Produkt-Animationen ersetzt — aktuell eine automatische Produktbild-Rotation.",ja:"製品アニメーションが提供され次第差し替えます。現在は製品写真の自動ローテーションです。",pt:"Será substituído por animações de produto fornecidas — agora é uma rotação automática de fotos."},
+"粉剂、软咀嚼、胶囊、滴剂、膏剂与营养凝胶，同一工厂多条产线，样品 7 天寄出。":{en:"To be replaced with supplied product motion graphics — currently an auto-rotating product slideshow.",es:"Se sustituirá por gráficos animados de producto suministrados; ahora es una rotación automática de fotos.",de:"Wird durch gelieferte Produkt-Animationen ersetzt — aktuell eine automatische Produktbild-Rotation.",ja:"製品アニメーションが提供され次第差し替えます。現在は製品写真の自動ローテーションです。",pt:"Será substituído por animações de produto fornecidas — agora é uma rotação automática de fotos."},
 "关节养护软咀嚼产品动图位":{en:"Hip & joint soft chews motion slot",es:"Espacio animado de masticables articulares",de:"Animations-Slot für Gelenk-Soft-Kaustücke",ja:"関節ケアソフトチュウのアニメーション枠",pt:"Espaço animado dos mastigáveis articulares"},
 "在线询盘":{en:"Send an inquiry",es:"Enviar una consulta",de:"Anfrage senden",ja:"見積もりを送る",pt:"Enviar uma consulta"},
 "泌尿护理":{en:"Urinary care",es:"Cuidado urinario",de:"Harnwegspflege",ja:"泌尿器ケア",pt:"Cuidado urinário"},
@@ -1886,7 +1907,7 @@ var LEAF = {
 "零售商":{en:"Retailers",es:"Minoristas",de:"Einzelhändler",ja:"小売業者",pt:"Varejistas"},
 "电商平台":{en:"E-commerce platforms",es:"Plataformas de e-commerce",de:"E-Commerce-Plattformen",ja:"ECプラットフォーム",pt:"Plataformas de e-commerce"},
 "兽医诊所":{en:"Veterinary clinics",es:"Clínicas veterinarias",de:"Tierarztpraxen",ja:"動物病院",pt:"Clínicas veterinárias"},
-"品牌方做贴牌与定制配方，进出口商走现货配方快速出货，零售商与电商平台用小批量多 SKU 测款，兽医诊所采购有 COA 背書的肠胃与关节护理线。":{en:"Brands run private label and custom formulas; importers ship stock formulas fast; retailers and e-commerce sellers test with small-batch multi-SKU runs; vet clinics buy COA-backed gut and joint care lines.",es:"Las marcas hacen marca propia y fórmulas a medida; los importadores despachan fórmulas de stock rápido; minoristas y e-commerce prueban con lotes pequeños multi-SKU; las clínicas compran líneas digestivas y articulares con COA.",de:"Marken fahren Eigenmarke und Custom-Formeln; Importeure versenden Lagerformeln schnell; Händler und E-Commerce testen mit kleinen Multi-SKU-Losen; Tierarztpraxen kaufen COA-gestützte Magen- und Gelenklinien.",ja:"ブランドはプライベートラベルとカスタム処方、輸出入業者は定番処方で迅速出荷、小売・ECは小ロット多SKUでテスト販売、動物病院はCOA付きの消化・関節ケアラインを調達します。",pt:"Marcas fazem marca própria e fórmulas sob medida; importadores despacham fórmulas de estoque rápido; varejistas e e-commerce testam com lotes pequenos multi-SKU; clínicas compram linhas digestivas e articulares com COA."},
+"品牌方做贴牌与定制配方，进出口商走现货配方快速出货，零售商与电商平台用小批量多 SKU 测款，兽医诊所采购有 COA 背书的肠胃与关节护理线。":{en:"Brands run private label and custom formulas; importers ship stock formulas fast; retailers and e-commerce sellers test with small-batch multi-SKU runs; vet clinics buy COA-backed gut and joint care lines.",es:"Las marcas hacen marca propia y fórmulas a medida; los importadores despachan fórmulas de stock rápido; minoristas y e-commerce prueban con lotes pequeños multi-SKU; las clínicas compran líneas digestivas y articulares con COA.",de:"Marken fahren Eigenmarke und Custom-Formeln; Importeure versenden Lagerformeln schnell; Händler und E-Commerce testen mit kleinen Multi-SKU-Losen; Tierarztpraxen kaufen COA-gestützte Magen- und Gelenklinien.",ja:"ブランドはプライベートラベルとカスタム処方、輸出入業者は定番処方で迅速出荷、小売・ECは小ロット多SKUでテスト販売、動物病院はCOA付きの消化・関節ケアラインを調達します。",pt:"Marcas fazem marca própria e fórmulas sob medida; importadores despacham fórmulas de estoque rápido; varejistas e e-commerce testam com lotes pequenos multi-SKU; clínicas compram linhas digestivas e articulares com COA."},
 "六项能力支撑每一笔 OEM/ODM 订单，从配方到单证一次对接完成。":{en:"Six capabilities back every OEM/ODM order — formula to documents, handled in one pass.",es:"Seis capacidades respaldan cada pedido OEM/ODM: de la fórmula a los documentos, en un solo contacto.",de:"Sechs Fähigkeiten tragen jeden OEM/ODM-Auftrag — von der Formel bis zu den Dokumenten in einem Durchgang.",ja:"6つの能力がすべてのOEM/ODM受注を支えます。処方から書類まで一括対応。",pt:"Seis capacidades sustentam cada pedido OEM/ODM — da fórmula aos documentos, em um só contato."},
 "一站式 OEM/ODM 方案":{en:"One-stop OEM/ODM solution",es:"Solución OEM/ODM integral",de:"OEM/ODM-Komplettlösung",ja:"ワンストップOEM/ODM",pt:"Solução OEM/ODM completa"},
 "配方、剂型、包装、单证一个窗口对接":{en:"Formula, dosage form, packaging and documents through one contact",es:"Fórmula, forma, envase y documentos con un solo contacto",de:"Formel, Darreichungsform, Verpackung und Dokumente über einen Ansprechpartner",ja:"処方・剤型・包装・書類を一つの窓口で対応",pt:"Fórmula, forma, embalagem e documentos em um só contato"},
@@ -1903,9 +1924,9 @@ var LEAF = {
 "证书为展示版：二维码与统一社会信用代码已模糊处理，完整原件在验厂或尽调时出示。":{en:"Certificates shown are display copies: QR codes and the unified social credit code are masked; unredacted originals are shown during factory audits and due diligence.",es:"Los certificados mostrados son copias de exhibición: códigos QR y código social unificado difuminados; los originales se muestran en auditorías y diligencia debida.",de:"Die gezeigten Zertifikate sind Ansichtskopien: QR-Codes und Sozialkreditnummer maskiert; Originale werden bei Audits und Due Diligence vorgelegt.",ja:"表示中の証明書は展示用コピーです。QRコードと統一社会信用コードはマスキング済みで、原本は工場監査・デューデリジェンス時に提示します。",pt:"Os certificados exibidos são cópias de exibição: QR codes e código social unificado mascarados; originais apresentados em auditorias e due diligence."},
 "公司视频位 · 约 2 分钟":{en:"Company video slot · approx. 2 min",es:"Espacio de video corporativo · aprox. 2 min",de:"Firmenvideo-Slot · ca. 2 Min.",ja:"会社動画枠・約2分",pt:"Espaço de vídeo da empresa · aprox. 2 min"},
 "公司视频位":{en:"Company video slot",es:"Espacio de video corporativo",de:"Firmenvideo-Slot",ja:"会社動画枠",pt:"Espaço de vídeo da empresa"},
-"正式公司视频由工厂提供后替换到这里；现在先用车间、实验室图片轮播展示，不使用任何外部工厂视频。":{en:"The official company video will replace this slot once the factory supplies it; for now it rotates our own workshop and lab photos — no third-party factory footage is used.",es:"El video oficial sustituirá este espacio cuando la fábrica lo suministre; por ahora rota nuestras propias fotos de taller y laboratorio, sin videos de fábricas ajenas.",de:"Das offizielle Firmenvideo ersetzt diesen Slot, sobald das Werk es liefert; aktuell rotieren unsere eigenen Werkstatt- und Laborfotos — kein fremdes Werksmaterial.",ja:"公式の会社動画が工場から提供され次第差し替えます。現在は自社の工場・ラボ写真のローテーションで、外部の工場動画は使用していません。",pt:"O vídeo oficial substituirá este espaço quando a fábrica o fornecer; por ora, rotaciona nossas próprias fotos da oficina e do laboratório — sem vídeos de fábricas de terceiros."},
+"灌装、旋盖、贴标在同一车间完成，每瓶喷码批次号，可追溯到原料批次与生产日期。":{en:"The official company video will replace this slot once the factory supplies it; for now it rotates our own workshop and lab photos — no third-party factory footage is used.",es:"El video oficial sustituirá este espacio cuando la fábrica lo suministre; por ahora rota nuestras propias fotos de taller y laboratorio, sin videos de fábricas ajenas.",de:"Das offizielle Firmenvideo ersetzt diesen Slot, sobald das Werk es liefert; aktuell rotieren unsere eigenen Werkstatt- und Laborfotos — kein fremdes Werksmaterial.",ja:"公式の会社動画が工場から提供され次第差し替えます。現在は自社の工場・ラボ写真のローテーションで、外部の工場動画は使用していません。",pt:"O vídeo oficial substituirá este espaço quando a fábrica o fornecer; por ora, rotaciona nossas próprias fotos da oficina e do laboratório — sem vídeos de fábricas de terceiros."},
 "虚拟工厂导览":{en:"Virtual factory tour",es:"Visita virtual a la fábrica",de:"Virtuelle Werksführung",ja:"バーチャル工場ツアー",pt:"Tour virtual da fábrica"},
-"切换标签在线看车间、实验室与办公区，点右上角可全屏查看。照片为工厂场景图，正式导览素材更新后同步替换。":{en:"Switch tabs to view the workshop, lab and office online; use the top-right button for fullscreen. Photos show factory scenes and will be updated with official tour media.",es:"Cambia de pestaña para ver taller, laboratorio y oficina; botón superior derecho para pantalla completa. Las fotos muestran escenas de la fábrica y se actualizarán con material oficial.",de:"Wechseln Sie die Tabs für Werkstatt, Labor und Büro; oben rechts Vollbild. Die Fotos zeigen Werksszenen und werden mit offiziellem Material aktualisiert.",ja:"タブ切り替えで工場・ラボ・オフィスをご覧いただけます。右上ボタンで全画面表示。写真は工場シーンで、公式素材に順次更新します。",pt:"Alterne as abas para ver oficina, laboratório e escritório; botão superior direito para tela cheia. As fotos mostram cenas da fábrica e serão atualizadas com material oficial."},
+"切换标签查看车间、实验室与办公区，点右上角可全屏放大。所有画面均来自本厂产线。":{en:"Switch tabs to view the workshop, lab and office online; use the top-right button for fullscreen. Photos show factory scenes and will be updated with official tour media.",es:"Cambia de pestaña para ver taller, laboratorio y oficina; botón superior derecho para pantalla completa. Las fotos muestran escenas de la fábrica y se actualizarán con material oficial.",de:"Wechseln Sie die Tabs für Werkstatt, Labor und Büro; oben rechts Vollbild. Die Fotos zeigen Werksszenen und werden mit offiziellem Material aktualisiert.",ja:"タブ切り替えで工場・ラボ・オフィスをご覧いただけます。右上ボタンで全画面表示。写真は工場シーンで、公式素材に順次更新します。",pt:"Alterne as abas para ver oficina, laboratório e escritório; botão superior direito para tela cheia. As fotos mostram cenas da fábrica e serão atualizadas com material oficial."},
 "生产车间":{en:"Workshop",es:"Taller",de:"Werkstatt",ja:"生産工場",pt:"Oficina"},
 "实验室":{en:"Laboratory",es:"Laboratorio",de:"Labor",ja:"ラボ",pt:"Laboratório"},
 "办公区":{en:"Office",es:"Oficina",de:"Büro",ja:"オフィス",pt:"Escritório"},
@@ -1941,11 +1962,30 @@ var LEAF = {
 "第 2 张：定制能力总览":{en:"Slide 2: customization overview",es:"Diapositiva 2: resumen de personalización",de:"Folie 2: Anpassungsübersicht",ja:"2枚目：カスタム概要",pt:"Slide 2: visão geral de personalização"},
 "第 3 张：展会计划":{en:"Slide 3: trade show plan",es:"Diapositiva 3: plan de ferias",de:"Folie 3: Messeplan",ja:"3枚目：展示会予定",pt:"Slide 3: plano de feiras"},
 "虚拟工厂导览区域":{en:"Virtual factory tour areas",es:"Zonas de la visita virtual",de:"Bereiche der virtuellen Führung",ja:"バーチャルツアーエリア",pt:"Áreas do tour virtual"},
-"虚拟导览：生产车间灌装贴标线":{en:"Virtual tour: workshop filling & labelling line",es:"Visita virtual: línea de llenado y etiquetado",de:"Virtuelle Führung: Abfüll- und Etikettierlinie",ja:"バーチャルツアー：充填・ラベリングライン",pt:"Tour virtual: linha de envase e rotulagem"}
+"虚拟导览：生产车间灌装贴标线":{en:"Virtual tour: workshop filling & labelling line",es:"Visita virtual: línea de llenado y etiquetado",de:"Virtuelle Führung: Abfüll- und Etikettierlinie",ja:"バーチャルツアー：充填・ラベリングライン",pt:"Tour virtual: linha de envase e rotulagem"},
+"完整资质与认证":{en:"Complete qualifications & certifications",es:"Cualificaciones y certificaciones completas",de:"Vollständige Qualifikationen und Zertifizierungen",ja:"完全な資格と認証",pt:"Qualificações e certificações completas"},"车间实拍":{en:"Workshop footage",es:"Imágenes de fábrica",de:"Werkstattaufnahmen",ja:"工場の実写",pt:"Imagens da fábrica"},"灌装 · 旋盖 · 贴标一条线":{en:"Filling, capping and labelling on one line",es:"Llenado, tapado y etiquetado en una línea",de:"Abfüllen, Verschließen und Etikettieren in einer Linie",ja:"充填・キャップ・ラベリングを一貫ラインで",pt:"Envase, tampa e rotulagem em uma linha"},"灌装、旋盖、贴标在同一车间完成，每瓶喷码批次号，可追溯到原料批次与生产日期。":{en:"Filling, capping and labelling run in one workshop; every bottle is code-printed with a batch number traceable to the raw-material lot and production date.",es:"El llenado, tapado y etiquetado se realizan en el mismo taller; cada frasco lleva impreso un número de lote rastreable hasta la materia prima y la fecha de producción.",de:"Abfüllen, Verschließen und Etikettieren laufen in einer Werkstatt; jede Flasche trägt eine Chargennummer, rückverfolgbar bis zur Rohstoffcharge und zum Produktionsdatum.",ja:"充填・キャップ・ラベリングを同一工場で行い、各ボトルに原料ロットと製造日まで追跡できるロット番号を印字します。",pt:"Envase, tampa e rotulagem na mesma oficina; cada frasco recebe um lote impresso, rastreável até a matéria-prima e a data de produção."},"剂型矩阵":{en:"Dosage formats",es:"Formatos de dosificación",de:"Darreichungsformen",ja:"剤形ラインナップ",pt:"Formatos de dosagem"},"六大剂型同厂生产":{en:"Six dosage formats, one factory",es:"Seis formatos, una fábrica",de:"Sechs Darreichungsformen, ein Werk",ja:"6つの剤形を1つの工場で",pt:"Seis formatos, uma fábrica"},"粉剂、软咀嚼、胶囊、滴剂、膏剂与营养凝胶，同一工厂多条产线，样品 7 天寄出。":{en:"Powders, soft chews, capsules, drops, pastes and nutritional gels — separate lines under one roof, samples out in 7 days.",es:"Polvos, masticables, cápsulas, gotas, pastas y geles nutricionales: líneas separadas bajo un mismo techo, muestras en 7 días.",de:"Pulver, Soft Chews, Kapseln, Tropfen, Pasten und Nährgele — getrennte Linien unter einem Dach, Muster in 7 Tagen.",ja:"パウダー、ソフトチュー、カプセル、ドロップ、ペースト、栄養ジェル — 同一工場内の専用ライン、サンプルは7日で発送。",pt:"Pós, soft chews, cápsulas, gotas, pastas e géis nutricionais — linhas separadas sob o mesmo teto, amostras em 7 dias."},"切换标签查看车间、实验室与办公区，点右上角可全屏放大。所有画面均来自本厂产线。":{en:"Switch tabs to view the workshop, lab and office; use the top-right button for full screen. All footage is from our own lines.",es:"Cambia de pestaña para ver el taller, el laboratorio y la oficina; usa el botón superior derecho para pantalla completa. Todas las imágenes son de nuestras líneas.",de:"Wechseln Sie die Tabs für Werkstatt, Labor und Büro; oben rechts auf Vollbild. Alle Aufnahmen stammen aus unseren eigenen Linien.",ja:"タブを切り替えて工場・ラボ・オフィスを表示。右上のボタンで全画面。すべて当社工場の撮影です。",pt:"Alterne as abas para ver a oficina, o laboratório e o escritório; use o botão superior direito para tela cheia. Todas as imagens são das nossas linhas."},"2027 年计划参加四场宠物行业展会，现场带全套样品与 COA 文件洽谈；展位号经官方确认后在下方更新。":{en:"Four pet-industry trade shows are planned for 2027, with full sample kits and COAs on the booth; booth numbers appear below once officially confirmed.",es:"Para 2027 están previstas cuatro ferias del sector; llevamos kits completos de muestras y COA al stand. Los números de stand se publican abajo al confirmarse.",de:"Für 2027 sind vier Fachmessen geplant; wir bringen komplette Mustersets und COAs mit. Standnummern erscheinen unten nach offizieller Bestätigung.",ja:"2027年に業界見本市4件への出展を予定。ブースにはサンプル一式とCOAを用意します。ブース番号は公式確定後に下記へ掲載します。",pt:"Quatro feiras do setor estão previstas para 2027, com kits completos de amostras e COAs no estande; os números aparecem abaixo após confirmação oficial."},
+"Live-Flora™ 益生菌粉 — 250g 罐装 · 犬猫通用 · OEM/ODM 贴牌定制 · 源头工厂直供":{"en": "Live-Flora™ Probiotic Powder — 250 g tub · dogs & cats · OEM/ODM private label · direct from factory", "es": "Probiótico en polvo Live-Flora™ — bote 250 g · perros y gatos · marca propia OEM/ODM · directo de fábrica", "de": "Live-Flora™ Probiotikum-Pulver — 250 g Dose · Hund & Katze · OEM/ODM Eigenmarke · direkt ab Werk", "ja": "Live-Flora™ プロバイオティクスパウダー — 250g 缶 · 犬猫共用 · OEM/ODM プライベートラベル · 工場直送", "pt": "Probiótico em pó Live-Flora™ — pote 250 g · cães e gatos · marca própria OEM/ODM · direto da fábrica"},
+"后生元调理凝胶 — 15ml 针管装 · 快速调理 · OEM/ODM 贴牌定制 · 源头工厂直供":{"en": "Postbiotic Digestive Gel — 15 ml syringe · fast-acting · OEM/ODM private label · direct from factory", "es": "Gel digestivo postbiótico — jeringa 15 ml · acción rápida · marca propia OEM/ODM · directo de fábrica", "de": "Postbiotisches Verdauungsgel — 15 ml Spritze · schnelle Wirkung · OEM/ODM Eigenmarke · direkt ab Werk", "ja": "ポストバイオティクス整腸ジェル — 15ml シリンジ · 即効ケア · OEM/ODM プライベートラベル · 工場直送", "pt": "Gel digestivo pós-biótico — seringa 15 ml · ação rápida · marca própria OEM/ODM · direto da fábrica"},
+"化毛营养膏 — 120g 软管 · 猫用 · OEM/ODM 贴牌定制 · 源头工厂直供":{"en": "Hairball Nutrition Paste — 120 g tube · for cats · OEM/ODM private label · direct from factory", "es": "Pasta nutricional anti-bolas de pelo — tubo 120 g · para gatos · marca propia OEM/ODM · directo de fábrica", "de": "Haarballen-Nährpaste — 120 g Tube · für Katzen · OEM/ODM Eigenmarke · direkt ab Werk", "ja": "毛玉ケア栄養ペースト — 120g チューブ · 猫用 · OEM/ODM プライベートラベル · 工場直送", "pt": "Pasta nutricional para bolas de pelo — tubo 120 g · para gatos · marca própria OEM/ODM · direto da fábrica"},
+"关节养护软咀嚼 — 60 粒罐装 · 氨糖 + 软骨素 · OEM/ODM 贴牌定制 · 源头工厂直供":{"en": "Joint Soft Chews — 60-count jar · glucosamine + chondroitin · OEM/ODM private label · direct from factory", "es": "Masticables articulares — bote 60 unidades · glucosamina + condroitina · marca propia OEM/ODM · directo de fábrica", "de": "Gelenk-Soft-Kaustücke — 60 Stück Dose · Glucosamin + Chondroitin · OEM/ODM Eigenmarke · direkt ab Werk", "ja": "関節ケアソフトチュウ — 60粒 缶 · グルコサミン＋コンドロイチン · OEM/ODM プライベートラベル · 工場直送", "pt": "Mastigáveis articulares — pote 60 unidades · glucosamina + condroitina · marca própria OEM/ODM · direto da fábrica"},
+"野生深海鱼油软胶囊 — 90 粒 · EPA + DHA · OEM/ODM 贴牌定制 · 源头工厂直供":{"en": "Wild Deep-Sea Fish Oil Softgels — 90 softgels · EPA + DHA · OEM/ODM private label · direct from factory", "es": "Omega de pescado de aguas profundas — 90 cápsulas · EPA + DHA · marca propia OEM/ODM · directo de fábrica", "de": "Wildfang-Tiefseefischöl — 90 Softgels · EPA + DHA · OEM/ODM Eigenmarke · direkt ab Werk", "ja": "天然深海フィッシュオイル — 90粒 · EPA＋DHA · OEM/ODM プライベートラベル · 工場直送", "pt": "Ômega de peixe de águas profundas — 90 cápsulas · EPA + DHA · marca própria OEM/ODM · direto da fábrica"},
+"皮毛护理喷雾 — 200ml · 免洗可舔 · OEM/ODM 贴牌定制 · 源头工厂直供":{"en": "Coat Care Spray — 200 ml · leave-in, lick-safe · OEM/ODM private label · direct from factory", "es": "Spray cuidado del pelo — 200 ml · sin enjuague, seguro si lo lamen · marca propia OEM/ODM · directo de fábrica", "de": "Fellpflege-Spray — 200 ml · ohne Ausspülen, lecksicher · OEM/ODM Eigenmarke · direkt ab Werk", "ja": "被毛ケアスプレー — 200ml · 洗い流し不要・舐めても安全 · OEM/ODM プライベートラベル · 工場直送", "pt": "Spray para pelagem — 200 ml · sem enxágue, seguro se lambido · marca própria OEM/ODM · direto da fábrica"},
+"洁齿磨牙棒 — 28 支袋装 · 薄荷味 · OEM/ODM 贴牌定制 · 源头工厂直供":{"en": "Dental Chew Sticks — 28-count bag · mint flavour · OEM/ODM private label · direct from factory", "es": "Palitos dentales — bolsa 28 unidades · sabor menta · marca propia OEM/ODM · directo de fábrica", "de": "Zahnpflege-Kaustäbe — 28 Stück Beutel · Minzgeschmack · OEM/ODM Eigenmarke · direkt ab Werk", "ja": "デンタルチュウスティック — 28本入り · ミント味 · OEM/ODM プライベートラベル · 工場直送", "pt": "Palitos dentais — saco 28 unidades · sabor menta · marca própria OEM/ODM · direto da fábrica"},
+"舒缓咀嚼片 — 45 片 · 茶氨酸 + 洋甘菊 · OEM/ODM 贴牌定制 · 源头工厂直供":{"en": "Calming Chews — 45 tablets · L-theanine + chamomile · OEM/ODM private label · direct from factory", "es": "Masticables relajantes — 45 comprimidos · L-teanina + manzanilla · marca propia OEM/ODM · directo de fábrica", "de": "Beruhigungs-Kautabletten — 45 Tabletten · L-Theanin + Kamille · OEM/ODM Eigenmarke · direkt ab Werk", "ja": "リラックスチュウタブレット — 45錠 · テアニン＋カモミール · OEM/ODM プライベートラベル · 工場直送", "pt": "Mastigáveis calmantes — 45 comprimidos · L-teanina + camomila · marca própria OEM/ODM · direto da fábrica"},
+"每日综合维生素粉 — 300g · 22 种维生素矿物质 · OEM/ODM 贴牌定制 · 源头工厂直供":{"en": "Daily Multivitamin Powder — 300 g · 22 vitamins & minerals · OEM/ODM private label · direct from factory", "es": "Multivitamínico diario en polvo — 300 g · 22 vitaminas y minerales · marca propia OEM/ODM · directo de fábrica", "de": "Tägliches Multivitamin-Pulver — 300 g · 22 Vitamine & Mineralstoffe · OEM/ODM Eigenmarke · direkt ab Werk", "ja": "毎日総合ビタミンパウダー — 300g · 22種のビタミン・ミネラル · OEM/ODM プライベートラベル · 工場直送", "pt": "Multivitamínico diário em pó — 300 g · 22 vitaminas e minerais · marca própria OEM/ODM · direto da fábrica"},
+"蔓越莓泌尿咀嚼片 — 60 粒 · 蔓越莓 + D-甘露糖 · OEM/ODM 贴牌定制 · 源头工厂直供":{"en": "Cranberry Urinary Chews — 60-count · cranberry + D-mannose · OEM/ODM private label · direct from factory", "es": "Masticables urinarios de arándano — 60 unidades · arándano + D-manosa · marca propia OEM/ODM · directo de fábrica", "de": "Cranberry-Harnwege-Kautabletten — 60 Stück · Cranberry + D-Mannose · OEM/ODM Eigenmarke · direkt ab Werk", "ja": "クランベリー泌尿ケアチュウ — 60粒 · クランベリー＋D-マンノース · OEM/ODM プライベートラベル · 工場直送", "pt": "Mastigáveis urinários de cranberry — 60 unidades · cranberry + D-manose · marca própria OEM/ODM · direto da fábrica"},
+"幼宠羊奶粉 — 200g 罐装 · 幼犬幼猫 · OEM/ODM 贴牌定制 · 源头工厂直供":{"en": "Puppy & Kitten Goat Milk Powder — 200 g tub · puppies & kittens · OEM/ODM private label · direct from factory", "es": "Leche de cabra para cachorros y gatitos — bote 200 g · cachorros y gatitos · marca propia OEM/ODM · directo de fábrica", "de": "Ziegenmilchpulver für Welpen & Kitten — 200 g Dose · Welpen & Kitten · OEM/ODM Eigenmarke · direkt ab Werk", "ja": "仔犬・仔猫用ヤギミルク — 200g 缶 · 幼犬・幼猫 · OEM/ODM プライベートラベル · 工場直送", "pt": "Leite de cabra para filhotes — pote 200 g · filhotes · marca própria OEM/ODM · direto da fábrica"},
+"犬猫健康组合礼盒 — 益生菌 + 鱼油 + 维生素 · OEM/ODM 贴牌定制 · 源头工厂直供":{"en": "Dog & Cat Health Gift Box — gift box · probiotic + fish oil + vitamins · OEM/ODM private label · direct from factory", "es": "Estuche de salud para perros y gatos — estuche · probiótico + omega + vitaminas · marca propia OEM/ODM · directo de fábrica", "de": "Gesundheits-Geschenkbox für Hund & Katze — Geschenkbox · Probiotika + Fischöl + Vitamine · OEM/ODM Eigenmarke · direkt ab Werk", "ja": "犬猫健康ギフトボックス — ギフトボックス · プロバイオティクス＋魚油＋ビタミン · OEM/ODM プライベートラベル · 工場直送", "pt": "Caixa presente saúde para cães e gatos — caixa presente · probiótico + ômega + vitaminas · marca própria OEM/ODM · direto da fábrica"},
+"Pet Fair Asia 亚洲宠物展 · Shanghai":{"en": "Pet Fair Asia · Shanghai", "es": "Pet Fair Asia · Shanghái", "de": "Pet Fair Asia · Shanghai", "ja": "Pet Fair Asia アジアペット展 · 上海", "pt": "Pet Fair Asia · Xangai"},
+"CIPS 中国国际宠物展 · Guangzhou":{"en": "CIPS · Guangzhou", "es": "CIPS · Guangzhou", "de": "CIPS · Guangzhou", "ja": "CIPS 中国国際ペット展 · 広州", "pt": "CIPS · Guangzhou"},
+"采购要求（剂型、包装、口味、目标市场等）":{"en": "Purchase requirements (dosage form, packaging, flavour, target market)", "es": "Requisitos de compra (forma, envase, sabor, mercado objetivo)", "de": "Anforderungen (Darreichungsform, Verpackung, Geschmack, Zielmarkt)", "ja": "ご要望（剤形・包装・フレーバー・ターゲット市場など）", "pt": "Requisitos de compra (forma, embalagem, sabor, mercado-alvo)"},
+"/ 1000 字":{"en": "/ 1000 chars", "es": "/ 1000 caracteres", "de": "/ 1000 Zeichen", "ja": "/ 1000文字", "pt": "/ 1000 caracteres"},
+"/ 1000 字 · 询盘发送至 pet@zzdsa.com":{"en": "/ 1000 chars · inquiry goes to pet@zzdsa.com", "es": "/ 1000 caracteres · consulta a pet@zzdsa.com", "de": "/ 1000 Zeichen · Anfrage an pet@zzdsa.com", "ja": "/ 1000文字 · お問い合わせは pet@zzdsa.com へ", "pt": "/ 1000 caracteres · consulta para pet@zzdsa.com"},
+"采购要求（剂型、包装、目标市场等）":{"en": "Purchase requirements (dosage form, packaging, target market)", "es": "Requisitos de compra (forma, envase, mercado objetivo)", "de": "Anforderungen (Darreichungsform, Verpackung, Zielmarkt)", "ja": "ご要望（剤形・包装・ターゲット市場など）", "pt": "Requisitos de compra (forma, embalagem, mercado-alvo)"}
 };
 /* Placeholders */
 var PH = {
-"在店内搜索产品…":{en:"Search products in this store…",es:"Buscar productos en la tienda…",de:"Produkte in diesem Shop suchen…",ja:"店舗内で製品を検索…",pt:"Buscar produtos nesta loja…"},
+"在店内搜索产品…":{en:"Search products…",es:"Buscar productos…",de:"Produkte suchen…",ja:"製品を検索…",pt:"Buscar produtos…"},
 "例如：王小明":{en:"e.g. Alex Morgan",es:"Ej.: Alex García",de:"z. B. Alex Müller",ja:"例：Alex Morgan",pt:"Ex.: Alex Silva"},
 "例如：德国 / 美国 / 日本":{en:"e.g. Germany / USA / Japan",es:"Ej.: Alemania / EE. UU. / Japón",de:"z. B. Deutschland / USA / Japan",ja:"例：ドイツ／アメリカ／日本",pt:"Ex.: Alemanha / EUA / Japão"},
 "点击上方产品卡片自动填入，也可手动填写":{en:"Click a product card above to fill this in, or type it manually",es:"Haz clic en una tarjeta de producto para completarlo, o escríbelo manualmente",de:"Klicken Sie oben auf eine Produktkarte zum Ausfüllen, oder tippen Sie es manuell ein",ja:"上の製品カードをクリックすると自動入力されます。手入力も可能です",pt:"Clique em um cartão de produto acima para preencher, ou digite manualmente"},
@@ -2005,11 +2045,7 @@ window.__leafVal = function(zh){
   if (!e) return zh;
   return e[L()] || e.en || zh;
 };
-function applyLang(lang){
-  if (LANGS.indexOf(lang) < 0) lang = "en";
-  window.__lang = lang;
-  document.documentElement.lang = (lang === "zh" ? "zh-CN" : lang);
-  /* leaf text nodes */
+function leafPass(lang){
   var all = document.querySelectorAll("body *:not(script):not(style):not(select):not(option)");
   for (var i = 0; i < all.length; i++){
     var el = all[i];
@@ -2022,6 +2058,12 @@ function applyLang(lang){
     var val = entry[lang] || entry.en;
     if (val && el.textContent.trim() !== val) el.textContent = val;
   }
+}
+function applyLang(lang){
+  if (LANGS.indexOf(lang) < 0) lang = "en";
+  window.__lang = lang;
+  document.documentElement.lang = (lang === "zh" ? "zh-CN" : lang);
+  leafPass(lang);
   /* options inside selects */
   var opts = document.querySelectorAll("option");
   for (var j = 0; j < opts.length; j++){
@@ -2053,13 +2095,18 @@ function applyLang(lang){
     document.querySelectorAll(h.sel).forEach(function(el){ el.innerHTML = h[lang] || h.en; });
   });
   /* trade-show dates */
-  document.querySelectorAll(".show .when").forEach(function(el){
+  document.querySelectorAll(".show-card .when").forEach(function(el){
     DATE_TR.forEach(function(d){ if (el.textContent.indexOf(d.match) >= 0 || LANGS.some(function(l){ return d[l] && el.textContent === d[l]; })) el.textContent = d[lang] || d.en; });
   });
   /* chips + dynamic content */
   var chipBtns = document.querySelectorAll("#chips .chip");
   chipBtns.forEach(function(b, idx){ if (window.CATS && CATS[idx]) b.textContent = catLabel(CATS[idx]); });
   if (typeof renderProducts === "function") renderProducts();
+  /* 卡片重建后再扫一遍，避免动态节点回退成中文 */
+  leafPass(lang);
+  document.querySelectorAll(".show-card .when").forEach(function(el){
+    DATE_TR.forEach(function(d){ if (el.textContent.indexOf(d.match) >= 0 || LANGS.some(function(l){ return d[l] && el.textContent === d[l]; })) el.textContent = d[lang] || d.en; });
+  });
   var sel = document.getElementById("langSelect");
   if (sel && sel.value !== lang) sel.value = lang;
   try { var u = new URL(window.location.href); u.searchParams.set("lang", lang); window.history.replaceState(null, "", u.toString()); } catch(e){}
