@@ -1,0 +1,12 @@
+# robots.txt — pet.zzdsa.com
+
+User-agent: *
+Allow: /
+
+Sitemap: https://pet.zzdsa.com/sitemap.xml
+
+# Content signals under Art. 4 of the EU Directive 2019/790 on copyright
+# and related rights in the Digital Single Market:
+#   search:    building a search index and providing search results — granted
+#   ai-input:  retrieval / grounding / real-time generative AI answers — granted
+#   ai-train:  training or fine-tuning AI models — not granted
